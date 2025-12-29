@@ -1,0 +1,9 @@
+
+/vendor
+/node_modules
+/.env
+.DS_Store
+Thumbs.db
+/storage/*.log
+/public/uploads/*
+!/public/uploads/.gitkeep

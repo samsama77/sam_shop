@@ -1,0 +1,17 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /my_pro/
+    
+    # Redirect to public folder
+    RewriteCond %{REQUEST_URI} !^/my_pro/public/
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
+
+# Disable directory browsing
+Options -Indexes
+
+# Protect important files
+<FilesMatch "^(config|database|\.env)">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
